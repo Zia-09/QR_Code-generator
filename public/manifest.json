@@ -1,0 +1,53 @@
+{
+  "name": "QR Generator Pro",
+  "short_name": "QR Generator",
+  "description": "Free professional QR code generator with advanced customization features",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#10b981",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["utilities", "productivity"],
+  "screenshots": [
+    {
+      "src": "https://images.pexels.com/photos/6804575/pexels-photo-6804575.jpeg?auto=compress&cs=tinysrgb&w=1280",
+      "sizes": "1280x720",
+      "type": "image/jpeg",
+      "label": "QR Code Generator Interface"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Create URL QR Code",
+      "short_name": "URL Code",
+      "description": "Create a QR code for a website URL",
+      "url": "/#url",
+      "icons": [{ "src": "/favicon.svg", "sizes": "96x96" }]
+    },
+    {
+      "name": "Create WiFi QR Code",
+      "short_name": "WiFi Code",
+      "description": "Create a QR code for WiFi credentials",
+      "url": "/#wifi",
+      "icons": [{ "src": "/favicon.svg", "sizes": "96x96" }]
+    },
+    {
+      "name": "Create vCard QR Code",
+      "short_name": "vCard Code",
+      "description": "Create a QR code for contact information",
+      "url": "/#vcard",
+      "icons": [{ "src": "/favicon.svg", "sizes": "96x96" }]
+    }
+  ],
+  "related_applications": [],
+  "prefer_related_applications": false
+}

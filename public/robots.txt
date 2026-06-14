@@ -1,0 +1,36 @@
+# Robots.txt for QR Generator Pro
+# https://qrgenerator.pro/
+
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://qrgenerator.pro/sitemap.xml
+
+# Disallow any admin or private areas (none for this static site)
+# Disallow: /admin/
+
+# Allow all major search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+# Block common crawler traps
+Disallow: /*?
+Disallow: /*.json$
+Disallow: /*.xml$
+Allow: /sitemap.xml
